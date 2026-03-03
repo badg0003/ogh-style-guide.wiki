@@ -4,9 +4,9 @@
 **Primary:** Libre Franklin  
 **Weights:** 400 (Regular), 600 (SemiBold)
 
-## Desktop scale
+## Scale
 
-| Element | Size | Weight | Line height |
+| Element | Desktop Size | Mobile Size | Weight | Line height |
 |--------|------|--------|-------------|
 | H1 | 42px | 30px | 600 | 1.2–1.3 |
 | H2 | 32px | 26px | 600 | 1.2–1.3 |
